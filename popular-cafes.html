@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>강릉 로컬 맵 | 인기카페찾기</title>
+  <meta name="description" content="강릉 로컬 맵에서 안목해변과 바다 전망 카페 흐름을 빠르게 살펴보세요.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="sub-page modern-sub-page" data-detail-page="popular-cafes">
+  <header class="sub-header">
+    <a class="sub-header-brand" href="index.html">Gangneung Local Map</a>
+    <a class="sub-header-back" href="food.html">맛집서비스</a>
+  </header>
+
+  <main>
+    <section class="sub-hero sub-hero-cafes">
+      <div class="sub-hero-media" aria-hidden="true"></div>
+      <div class="sub-hero-overlay" aria-hidden="true"></div>
+      <div class="sub-hero-copy">
+        <h1 class="sub-hero-brand motion-sequence">강릉 로컬 맵</h1>
+        <h2 class="sub-hero-title motion-sequence">인기카페찾기</h2>
+        <div class="sub-hero-actions motion-sequence">
+          <a class="hero-button hero-button-primary" href="food.html">맛집서비스</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sub-section reveal-on-scroll">
+      <div class="sub-list" role="list">
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">01</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>바다를 보며 쉬기 좋은 곳</strong>
+              <span>창가와 테라스에서 시야가 트인 카페 흐름을 먼저 봅니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="ocean-view-cafes">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">02</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>산책과 함께 좋은 코스</strong>
+              <span>해변을 걷고 바로 들어가기 좋은 카페 동선을 고릅니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="walk-and-cafe">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">03</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>강릉다운 카페 거리</strong>
+              <span>안목해변 커피거리처럼 지역의 공기를 그대로 느끼는 곳을 봅니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="coffee-street">자세히 보기</button>
+          </div>
+        </article>
+      </div>
+
+      <section class="detail-box" id="detail-box" hidden aria-live="polite">
+        <div class="detail-box-head">
+          <p class="sub-section-label">추천 장소</p>
+          <button class="detail-close" type="button" aria-label="상세 정보 닫기">닫기</button>
+        </div>
+        <div class="detail-box-summary">
+          <h3 class="detail-box-title"></h3>
+          <p class="detail-box-meta"></p>
+        </div>
+        <div class="detail-review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

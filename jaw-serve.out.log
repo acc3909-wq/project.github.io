@@ -1,0 +1,28 @@
+
+  🦈 cli-jaw serve — port 3457
+
+[jaw:startup] memory ready, hasSoul: true
+[memory] MEMORY.md loaded: 69 chars
+[prompt] AGENTS.md generated at C:\Users\caa39\.cli-jaw
+
+  🦈 Jaw Agent — http://localhost:3457
+
+  CLI:    codex
+  Perms:  auto
+  CWD:    C:\Users\caa39\.cli-jaw
+  DB:     C:\Users\caa39\.cli-jaw\jaw.db
+  Prompts: C:\Users\caa39\.cli-jaw\prompts
+  Auth:   1aa3f5f6... (token required for remote requests (localhost bypassed))
+  curl:   curl -H "Authorization: Bearer $(cat ~/.cli-jaw/token)" http://localhost:3457/api/status
+
+[mcp-sync] unified config exists: C:\Users\caa39\.cli-jaw\mcp.json
+[skills] Codex: 0 active, 0 ref
+[skills] fetching latest skills from GitHub...
+[skills] ✅ GitHub: 0 new, 0 updated
+  MCP:    ~/.cli-jaw/mcp.json
+[tg] ⏭️  Telegram pending (disabled or no token)
+[heartbeat] 0 jobs active
+[codex-config] context window OFF
+[jaw:fallback] state reset
+[heartbeat] file changed — reloading
+[heartbeat] 0 jobs active

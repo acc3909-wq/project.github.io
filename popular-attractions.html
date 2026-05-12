@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>강릉 로컬 맵 | 인기관광지</title>
+  <meta name="description" content="강릉 로컬 맵에서 강릉의 대표 관광지 장면을 빠르게 살펴보세요.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="sub-page modern-sub-page" data-detail-page="popular-attractions">
+  <header class="sub-header">
+    <a class="sub-header-brand" href="index.html">Gangneung Local Map</a>
+    <a class="sub-header-back" href="tour.html">관광서비스</a>
+  </header>
+
+  <main>
+    <section class="sub-hero sub-hero-attractions">
+      <div class="sub-hero-media" aria-hidden="true"></div>
+      <div class="sub-hero-overlay" aria-hidden="true"></div>
+      <div class="sub-hero-copy">
+        <h1 class="sub-hero-brand motion-sequence">강릉 로컬 맵</h1>
+        <h2 class="sub-hero-title motion-sequence">인기관광지</h2>
+        <div class="sub-hero-actions motion-sequence">
+          <a class="hero-button hero-button-primary" href="tour.html">관광서비스</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sub-section reveal-on-scroll">
+      <div class="sub-list" role="list">
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">01</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>경포대</strong>
+              <span>강릉을 대표하는 풍경과 시야를 가장 먼저 만나는 장소입니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="gyeongpodae">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">02</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>경포해변</strong>
+              <span>넓은 해변과 산책 리듬으로 강릉의 바다를 가장 가깝게 느낍니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="gyeongpo-beach">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">03</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>오죽헌</strong>
+              <span>차분한 전통 공간으로 강릉의 또 다른 결을 보여줍니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="ojukheon">자세히 보기</button>
+          </div>
+        </article>
+      </div>
+
+      <section class="detail-box" id="detail-box" hidden aria-live="polite">
+        <div class="detail-box-head">
+          <p class="sub-section-label">추천 장소</p>
+          <button class="detail-close" type="button" aria-label="상세 정보 닫기">닫기</button>
+        </div>
+        <div class="detail-box-summary">
+          <h3 class="detail-box-title"></h3>
+          <p class="detail-box-meta"></p>
+        </div>
+        <div class="detail-review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

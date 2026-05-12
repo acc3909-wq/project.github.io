@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>강릉 로컬 맵 | 인기맛집찾기</title>
+  <meta name="description" content="강릉 로컬 맵에서 강릉의 대표 먹거리와 맛집 지역을 빠르게 살펴보세요.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="sub-page modern-sub-page" data-detail-page="popular-restaurants">
+  <header class="sub-header">
+    <a class="sub-header-brand" href="index.html">Gangneung Local Map</a>
+    <a class="sub-header-back" href="food.html">맛집서비스</a>
+  </header>
+
+  <main>
+    <section class="sub-hero sub-hero-restaurants">
+      <div class="sub-hero-media" aria-hidden="true"></div>
+      <div class="sub-hero-overlay" aria-hidden="true"></div>
+      <div class="sub-hero-copy">
+        <h1 class="sub-hero-brand motion-sequence">강릉 로컬 맵</h1>
+        <h2 class="sub-hero-title motion-sequence">인기맛집찾기</h2>
+        <div class="sub-hero-actions motion-sequence">
+          <a class="hero-button hero-button-primary" href="food.html">맛집서비스</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sub-section reveal-on-scroll">
+      <div class="sub-list" role="list">
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">01</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>시장 먹거리</strong>
+              <span>강릉중앙시장에서 여러 먹거리를 짧게 돌며 보기 좋습니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="market-food">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">02</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>로컬 음식</strong>
+              <span>초당순두부와 장칼국수처럼 강릉을 대표하는 메뉴를 먼저 봅니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="local-dishes">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">03</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>간단한 간식</strong>
+              <span>이동 중 바로 먹기 좋은 시장 간식과 짧은 들름 코스를 고릅니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="quick-snacks">자세히 보기</button>
+          </div>
+        </article>
+      </div>
+
+      <section class="detail-box" id="detail-box" hidden aria-live="polite">
+        <div class="detail-box-head">
+          <p class="sub-section-label">추천 장소</p>
+          <button class="detail-close" type="button" aria-label="상세 정보 닫기">닫기</button>
+        </div>
+        <div class="detail-box-summary">
+          <h3 class="detail-box-title"></h3>
+          <p class="detail-box-meta"></p>
+        </div>
+        <div class="detail-review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

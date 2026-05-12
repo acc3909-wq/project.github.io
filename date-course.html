@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>강릉 로컬 맵 | 데이트코스 추천</title>
+  <meta name="description" content="강릉 로컬 맵에서 강릉의 데이트 코스를 빠르게 살펴보세요.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="sub-page modern-sub-page" data-detail-page="date-course">
+  <header class="sub-header">
+    <a class="sub-header-brand" href="index.html">Gangneung Local Map</a>
+    <a class="sub-header-back" href="tour.html">관광서비스</a>
+  </header>
+
+  <main>
+    <section class="sub-hero sub-hero-date">
+      <div class="sub-hero-media" aria-hidden="true"></div>
+      <div class="sub-hero-overlay" aria-hidden="true"></div>
+      <div class="sub-hero-copy">
+        <h1 class="sub-hero-brand motion-sequence">강릉 로컬 맵</h1>
+        <h2 class="sub-hero-title motion-sequence">데이트코스 추천</h2>
+        <div class="sub-hero-actions motion-sequence">
+          <a class="hero-button hero-button-primary" href="tour.html">관광서비스</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sub-section reveal-on-scroll">
+      <div class="sub-list" role="list">
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">01</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>안목해변 산책 → 카페거리</strong>
+              <span>바다를 걷고 바로 카페로 이어지는 가장 강릉다운 코스입니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="anmok-course">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">02</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>경포대 → 경포해변 산책</strong>
+              <span>전망과 해변을 한 흐름으로 묶은 넓고 느린 코스입니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="gyeongpo-course">자세히 보기</button>
+          </div>
+        </article>
+
+        <article class="sub-list-item" role="listitem">
+          <span class="sub-list-index">03</span>
+          <div class="sub-list-body">
+            <div>
+              <strong>오죽헌 → 한옥 분위기</strong>
+              <span>조용하고 단정한 무드로 움직이고 싶을 때 고르기 좋습니다.</span>
+            </div>
+            <button class="detail-trigger" type="button" data-place-id="hanok-course">자세히 보기</button>
+          </div>
+        </article>
+      </div>
+
+      <section class="detail-box" id="detail-box" hidden aria-live="polite">
+        <div class="detail-box-head">
+          <p class="sub-section-label">추천 장소</p>
+          <button class="detail-close" type="button" aria-label="상세 정보 닫기">닫기</button>
+        </div>
+        <div class="detail-box-summary">
+          <h3 class="detail-box-title"></h3>
+          <p class="detail-box-meta"></p>
+        </div>
+        <div class="detail-review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
